@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+sentence-transformers
+faiss-cpu
+python-docx
+PyPDF2
+requests
